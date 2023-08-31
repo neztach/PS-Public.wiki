@@ -1,5 +1,5 @@
 ## PowerShell Cheat Sheet
-### Basics
+### [Basics](https://github.com/neztach/PS-Public/wiki/Basics)
 * [Operators](https://github.com/neztach/PS-Public/wiki/Operators)
 * [Regular Expressions](https://github.com/neztach/PS-Public/wiki/REGEX)
 * [Flow Control](https://github.com/neztach/PS-Public/wiki/Flow)
