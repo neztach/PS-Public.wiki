@@ -37,7 +37,7 @@ Get-Command -Name *varia*
 </td>
 <td>Get a list of commands related to variable management</td>
 </tr>
-<tr><td>Code</td><td>Explanation</td></tr>
+<tr><td colspan="2"></td></tr>
 <tr>
 <td>
 
@@ -65,7 +65,7 @@ Get-Variable | ? { $PSItem.Options -contains 'readonly' }
 </td>
 <td>Get variables with the "ReadOnly" option set</td>
 </tr>
-<tr><td>Code</td><td>Explanation</td></tr>
+<tr><td colspan="2"></td></tr>
 <tr>
 <td>
 
@@ -93,7 +93,7 @@ New-Variable FirstName -Value Trevor -Option ReadOnly
 </td>
 <td>Create a variable that can only be removed by specifying the -Force parameter on Remove-Variable</td>
 </tr>
-<tr><td>Code</td><td>Explanation</td></tr>
+<tr><td colspan="2"></td></tr>
 <tr>
 <td>
 
