@@ -160,6 +160,7 @@ $FoodToEat = $BaconIsYummy ? 'bacon' : 'beets'
 
 ```powershell
 'Trevor' -is [string]
+```
 </td>
 <td>Is 'Trevor' a string? Yes. Returns $true.</td>
 </tr>
