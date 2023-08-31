@@ -1,0 +1,17 @@
+## PowerShell Cheat Sheet
+### Basics
+* [Operators](https://github.com/neztach/PS-Public/wiki/Operators)
+* [Regular Expressions](https://github.com/neztach/PS-Public/wiki/REGEX)
+* [Flow Control](https://github.com/neztach/PS-Public/wiki/Flow)
+* [Variables](https://github.com/neztach/PS-Public/wiki/Vars)
+* [Functions](https://github.com/neztach/PS-Public/wiki/Functions)
+* [Working with Modules](https://github.com/neztach/PS-Public/wiki/Modules)
+* [Module Management](https://github.com/neztach/PS-Public/wiki/ModuleMgmt)
+* [Filesystem](https://github.com/neztach/PS-Public/wiki/FileSystem)
+* [Hashtables (Dictionary)](https://github.com/neztach/PS-Public/wiki/Hashtables)
+* [Windows Management Instrumentation (WMI) (Windows only)](https://github.com/neztach/PS-Public/wiki/WMI)
+* [Asynchronous Event Registration](https://github.com/neztach/PS-Public/wiki/AER)
+* [PowerShell Drives (PSDrives)](https://github.com/neztach/PS-Public/wiki/Drives)
+* [Data Management](https://github.com/neztach/PS-Public/wiki/DataMgmt)
+* [PowerShell Classes](https://github.com/neztach/PS-Public/wiki/Classes)
+* [REST APIs](https://github.com/neztach/PS-Public/wiki/RestAPI)
