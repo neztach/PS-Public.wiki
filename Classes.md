@@ -84,6 +84,30 @@ class Person {
 <td>
 
 ```powershell
+class Person {
+    [string] $FirstName
+    [string] $LastName = 'Sullivan'
+    [int] $Age
+
+    Person() {
+    }
+
+    Person([string] $FirstName) {
+        $this.FirstName = $FirstName
+    }
+
+    [string] FullName() {
+        return '{0} {1}' -f $this.FirstName, $this.LastName
+    }
+}
+```
+</td>
+<td>Full Class</td>
+</tr>
+<tr>
+<td>
+
+```powershell
 $Person01 = [Person]::new()
 ```
 </td>
@@ -171,6 +195,24 @@ class Server {
 ```
 </td>
 <td></td>
+</tr>
+<tr>
+<td>
+
+```powershell
+class Server {
+    [string] $Name
+    [System.Net.IPAddress] $IPAddress
+    [string] $SSHKey = "$HOME/.ssh/id_rsa"
+    [string] $Username
+  
+    RunCommand([string] $Command) {
+        ssh -i $this.SSHKey $this.Username@$this.Name $this.Command
+    }
+}
+```
+</td>
+<td>Full class</td>
 </tr>
 <tr><td colspan="2"</td></tr>
 <tr>
